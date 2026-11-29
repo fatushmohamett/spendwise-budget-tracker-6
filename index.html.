@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpendWise Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>SpendWise</h1>
+    <p>Personal Budget & Expense Tracker</p>
+</header>
+
+<main>
+    <section class="card">
+        <h2>Set Your Budget</h2>
+        <form id="budgetForm">
+            <input type="number" id="budget"
+                placeholder="Enter your budget (KSh)"
+                min="1" step="0.01" required>
+            <button type="submit">Set Budget</button>
+        </form>
+    </section>
+
+    <section class="summary">
+        <div class="card">
+            <h3>Total Budget</h3>
+            <p id="totalBudget">KSh 0</p>
+        </div>
+
+        <div class="card">
+            <h3>Total Expenses</h3>
+            <p id="totalExpenses">KSh 0</p>
+        </div>
+
+        <div class="card">
+            <h3>Balance</h3>
+            <p id="balance">KSh 0</p>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>Add New Expense</h2>
+        <form id="expenseForm">
+            <input type="text" id="expenseName"
+                placeholder="Expense name" required>
+
+            <input type="number" id="expenseAmount"
+                placeholder="Amount (KSh)"
+                min="0.01" step="0.01" required>
+
+            <select id="expenseCategory" required>
+                <option value="">Choose Category</option>
+                <option value="Food">Food</option>
+                <option value="Transport">Transport</option>
+                <option value="Education">Education</option>
+                <option value="Shopping">Shopping</option>
+                <option value="Bills">Bills</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <button type="submit">Add Expense</button>
+        </form>
+    </section>
+
+    <section class="card">
+        <h2>Budget Status</h2>
+        <p id="status">Please set your budget.</p>
+    </section>
+
+    <section class="card">
+        <h2>Expense History</h2>
+        <ul id="expenseList">
+            <li>No expenses added yet.</li>
+        </ul>
+    </section>
+</main>
+
+<footer>
+    <p>SpendWise &copy; 2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
